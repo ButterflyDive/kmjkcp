@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/vendor/
+composer.lock
+/.phpunit.cache/
+/.phpunit.result.cache
+/phpunit.xml
+/phpstan.neon
+/.php-cs-fixer.cache
+/.idea/
+/.vscode/
+.DS_Store
+*.log
